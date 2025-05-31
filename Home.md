@@ -3,7 +3,7 @@
 
 
 
-Morse code represented as a decoding trie; each left and right edge indicates a dot or dash, respectively.
+[Morse code](https://en.wikipedia.org/wiki/Morse_code) represented as a decoding trie; each left and right edge indicates a dot or dash, respectively.
 
 ![image](https://github.com/user-attachments/assets/25937871-3aa9-4e9b-8841-a447e0194073)
 
