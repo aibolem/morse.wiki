@@ -4,6 +4,8 @@
 C:\Users\*\Downloads\extensions\braille
 
 
+https://arxiv.org/abs/2407.14212
+
 https://aibolem.github.io/morse/
 
 
@@ -345,3 +347,7 @@ ___
 
 
 https://jinh.kr/morse/
+
+
+
+![image](https://github.com/user-attachments/assets/ed756289-4b05-4f74-a236-e3fa66aa4a33)
