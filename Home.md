@@ -1,7 +1,7 @@
 [Welcome to the morse wiki!
 ](https://github.com/aibolem/morse/wiki/Home)
 
-
+<img src="https://github.com/aibolem/morse/blob/gh-pages/image/morse_comparison.svg">
 
 [Morse code](https://en.wikipedia.org/wiki/Morse_code) represented as a decoding trie; each left and right edge indicates a dot or dash, respectively.
 
