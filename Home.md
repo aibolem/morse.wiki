@@ -13,9 +13,10 @@ Morse code represented as a decoding trie; each left and right edge indicates a 
 
 more: 
 
-https://aibolem.github.io/morse/i18n/Декодер%20UTF-8%20без%20ветвей_uR.pdf
 
 https://aibolem.github.io/morse/i18n/Конечные%20автоматы%20—%20замечательные%20инструменты.pdf
+
+![image](https://github.com/user-attachments/assets/b47c8315-5fd2-44b9-82a6-651cc0bb9771)
 
 https://aibolem.github.io/morse/i18n/State%20machines%20are%20wonderful%20tools.pdf
 
@@ -24,6 +25,10 @@ https://aibolem.github.io/morse/i18n/Among%20Us_%20Morse%20code%20puzzle%20_%20P
 https://aibolem.github.io/morse/i18n/Among%20Us_%20Morse%20code%20puzzle%20_%20Possibly%20Wrong_eN.pdf
 
 https://aibolem.github.io/morse/i18n/A%20Branchless%20UTF-8%20Decoder_eN.pdf
+
+![image](https://github.com/user-attachments/assets/8e603d8a-88e3-4af2-af49-385687a10684)
+
+https://aibolem.github.io/morse/i18n/Декодер%20UTF-8%20без%20ветвей_uR.pdf
 
 L:\Clones_github\braille_ok\morse-gh-pages
 
