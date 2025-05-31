@@ -1,11 +1,7 @@
 [Welcome to the morse wiki!
 ](https://github.com/aibolem/morse/wiki/Home)
 
-The following figure shows a spectrogram of the audio clip, with time on the x-axis, and each vertical slice showing the Fourier transform of a short (roughly 50 ms) sliding window of the signal centered at the corresponding time. We can clearly see the “dots” and “dashes” at around 1 kHz, with the corresponding translation overlaid in yellow.
 
-![image](https://github.com/user-attachments/assets/e1f6ea10-1f37-400d-8e00-3283ad3b51aa)
-
-Spectrogram of the Comms room audio, with the translated Morse code also indicated in yellow.
 
 Morse code represented as a decoding trie; each left and right edge indicates a dot or dash, respectively.
 
@@ -21,6 +17,12 @@ https://aibolem.github.io/morse/i18n/Конечные%20автоматы%20—%2
 https://aibolem.github.io/morse/i18n/State%20machines%20are%20wonderful%20tools.pdf
 
 https://aibolem.github.io/morse/i18n/Among%20Us_%20Morse%20code%20puzzle%20_%20Possibly%20Wrong_uR.pdf
+
+The following figure shows a spectrogram of the audio clip, with time on the x-axis, and each vertical slice showing the Fourier transform of a short (roughly 50 ms) sliding window of the signal centered at the corresponding time. We can clearly see the “dots” and “dashes” at around 1 kHz, with the corresponding translation overlaid in yellow.
+
+![image](https://github.com/user-attachments/assets/e1f6ea10-1f37-400d-8e00-3283ad3b51aa)
+
+Spectrogram of the Comms room audio, with the translated Morse code also indicated in yellow.
 
 https://aibolem.github.io/morse/i18n/Among%20Us_%20Morse%20code%20puzzle%20_%20Possibly%20Wrong_eN.pdf
 
