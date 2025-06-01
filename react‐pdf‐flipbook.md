@@ -49,6 +49,8 @@ Audiobook https://github.com/aibolem/db/wiki/Audiobook_db
 
 # [Schwesters_notice](https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/schwestn.html)
 
+https://github.com/aibolem/react-pdf-flipbook/releases/tag/1.0
+
 https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/schwestn.html
 
 ![image](https://github.com/user-attachments/assets/3db796d4-f3b2-405b-a5ba-79da788c7cfa)
