@@ -22,6 +22,8 @@ M ––     Z ––··			ㅍ –––    ㅔ –·––			    Л ·–·· 
 
 ```
 
+```
+
 로마자 모스 부호
 문자 부호  문자 부호
 A ·–     N –·
@@ -60,6 +62,14 @@ M ––     Z ––··
 3 ···––, ···–  8 –––··, –··
 4 ····–, ····– 9 ––––·, –·
 5 ·····, ····· 0 –––––, –
+
+
+```
+![image](https://github.com/user-attachments/assets/b025f14e-5f97-4ebb-a7c6-7a56a6dc3434)
+![image](https://github.com/user-attachments/assets/934f2c96-fe12-4d48-b2be-4ed30ee85a23)
+![image](https://github.com/user-attachments/assets/5b0acbb7-4eba-4e73-9669-9dee3a5fe8b5)
+![image](https://github.com/user-attachments/assets/1c61ba49-65c5-417f-a8d2-e6f267248649)
+
 
 [Morse code](https://en.wikipedia.org/wiki/Morse_code) represented as a decoding trie; each left and right edge indicates a dot or dash, respectively.
 
