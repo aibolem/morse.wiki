@@ -1,5 +1,6 @@
-[Welcome to the morse wiki!
-](https://github.com/aibolem/morse/wiki/Home)
+[Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
+
+relative theme links:
 
 https://aibolem.github.io/mpds-ml-labs/webassets/props.html
 
