@@ -1,7 +1,11 @@
 [Welcome to the morse wiki!
 ](https://github.com/aibolem/morse/wiki/Home)
 
+https://aibolem.github.io/mpds-ml-labs/webassets/props.html
+
 https://barionleg.github.io/dbRAIllE_Y_AW/props2.html
+
+more about: https://github.com/barionleg/speakns/wiki  & https://github.com/aibolem/mpds-ml-labs/wiki
 
 https://aibolem.github.io/morse/i18n/Конечные%20автоматы%20—%20замечательные%20инструменты.pdf
 
