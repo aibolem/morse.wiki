@@ -13,6 +13,8 @@ https://barionleg.github.io/dbRAIllE_Y_AW/props2.html
 
 more about: https://github.com/barionleg/speakns/wiki  & https://github.com/aibolem/mpds-ml-labs/wiki
 
+good article on Physic Chemie enad dialects language(|)landuage Pucckuü by Mende'leev Lomonosov from my roots sciense house. OBS! Scenhouse is other ...
+
 https://aibolem.github.io/morse/i18n/Конечные%20автоматы%20—%20замечательные%20инструменты.pdf
 
 ![image](https://github.com/user-attachments/assets/30f03dc7-bd5d-4923-913d-5150beb0d276)
