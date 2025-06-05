@@ -1,6 +1,10 @@
 [Welcome to the morse wiki!
 ](https://github.com/aibolem/morse/wiki/Home)
 
+https://barionleg.github.io/dbRAIllE_Y_AW/props2.html
+
+https://aibolem.github.io/morse/i18n/Конечные%20автоматы%20—%20замечательные%20инструменты.pdf
+
 <img src="https://github.com/aibolem/morse/blob/gh-pages/image/morse_comparison.svg">
 
 ```
