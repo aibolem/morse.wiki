@@ -9,6 +9,9 @@ more about: https://github.com/barionleg/speakns/wiki  & https://github.com/aibo
 
 https://aibolem.github.io/morse/i18n/Конечные%20автоматы%20—%20замечательные%20инструменты.pdf
 
+![image](https://github.com/user-attachments/assets/30f03dc7-bd5d-4923-913d-5150beb0d276)
+
+
 <img src="https://github.com/aibolem/morse/blob/gh-pages/image/morse_comparison.svg">
 
 ```
