@@ -3,6 +3,11 @@
 
 https://aibolem.github.io/mpds-ml-labs/webassets/props.html
 
+![image](https://github.com/user-attachments/assets/0204d0a6-d2c6-4930-9c51-f803436d1bb1)
+
+![image](https://github.com/user-attachments/assets/39b4e207-1a03-47f6-8a24-8a7ac1e8f3b5)
+
+
 https://barionleg.github.io/dbRAIllE_Y_AW/props2.html
 
 more about: https://github.com/barionleg/speakns/wiki  & https://github.com/aibolem/mpds-ml-labs/wiki
