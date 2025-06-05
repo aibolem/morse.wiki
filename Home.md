@@ -1,5 +1,11 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+АЗВУКА МОРЗЕ, также на народно рабоче крестянском = Азбука. нÅ Диалекте Åнгстрём = Ångströmm på svenska eller på kusenbär: СВЕНСКА, кОтОРАЯ вмещАЕт в СЕбе От А До З [A_Z + bokstävar], тОйсть A_Z_E_R_T_Y; А на πΩ_Русский будет actually АRЗВУКА, гДе 
+
+*AR симвоЛизируют АЯ [А до Я] и ЗВУКИ*  
+
+маваши дзуки это другОе ...
+
 relative theme links:
 
 https://aibolem.github.io/mpds-ml-labs/webassets/props.html
