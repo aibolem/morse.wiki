@@ -1,5 +1,12 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+
+have to find submarine color to compare
+
+![image](https://github.com/user-attachments/assets/68e9d7ef-8f59-4204-b3ec-55547e935f6a)
+
+
+
 АЗВУКА МОРЗЕ, также на народно рабоче крестянском = Азбука. нÅ Диалекте Åнгстрём = Ångströmm på svenska eller på kusenbär: СВЕНСКА, кОтОРАЯ вмещАЕт в СЕбе От А До З [A_Z + bokstävar], тОйсть A_Z_E_R_T_Y; А на πΩ_Русский будет actually АRЗВУКА, гДе 
 
 *AR симвоЛизируют АЯ [А до Я] и ЗВУКИ*  
