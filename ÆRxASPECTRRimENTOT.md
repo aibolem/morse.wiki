@@ -1,5 +1,7 @@
-ÆRxASPECTRRimENTOT
+[ÆRxASPECTRRimENTOT](https://github.com/aibolem/morse/wiki/%C3%86RxASPECTRRimENTOT)
+
 Æ℞Å$₽€©тЯRimЭИтØT
+
 Æ℞Å$₽€©тЯRimЭიტØт
 
 
