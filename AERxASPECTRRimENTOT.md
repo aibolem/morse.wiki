@@ -1,4 +1,4 @@
-[ÆRxASPECTRRimENTOT](https://github.com/aibolem/morse/wiki/%C3%86RxASPECTRRimENTOT)
+[ÆRxASPECTRRimENTOT](https://github.com/aibolem/morse/wiki/AERxASPECTRRimENTOT)
 
 Æ℞Å$₽€©тЯRimЭИтØT
 
