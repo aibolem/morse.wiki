@@ -4,7 +4,10 @@
 
 𒐕𒑰
 
-have to find submarine color to compare
+have to find submarine color to compare: [submarine ColourTranslator](https://github.com/barionleg/pitch_color_synthesia/wiki/submarine-ColourTranslator)
+
+lokalt: E:\Users\***\Pictures\Solar Audio\Submarine_work  
+
 
 ![image](https://github.com/user-attachments/assets/68e9d7ef-8f59-4204-b3ec-55547e935f6a)
 
