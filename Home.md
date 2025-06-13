@@ -1,5 +1,8 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+⟲ ⤽ 
+
+𒐕𒑰
 
 have to find submarine color to compare
 
