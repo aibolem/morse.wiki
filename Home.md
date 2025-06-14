@@ -8,6 +8,8 @@ have to find submarine color to compare: [submarine ColourTranslator](https://gi
 
 lokalt: E:\Users\***\Pictures\Solar Audio\Submarine_work  
 
+L:\Clones_github\morse_code_bar\images
+
 
 ![image](https://github.com/user-attachments/assets/68e9d7ef-8f59-4204-b3ec-55547e935f6a)
 
