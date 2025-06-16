@@ -491,3 +491,12 @@ https://jinh.kr/morse/
 
 
 ![image](https://github.com/user-attachments/assets/ed756289-4b05-4f74-a236-e3fa66aa4a33)
+
+
+[Alphabet phonétique de l'OTAN](https://fr.wikipedia.org/wiki/Alphabet_phon%C3%A9tique_de_l%27OTAN)
+
+![image](https://github.com/user-attachments/assets/700dd8ef-0583-4f99-af40-0f9ba86522c7)
+
+
+
+
