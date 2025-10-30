@@ -1,8 +1,14 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+https://aibolem.github.io/morse/
+
+morse by different
+
+ꙕю ꙔЮ ゆ herackloㅎეlifes
+
 ⟲ ⤽ 
 
-𒐕𒑰
+𒐕𒑰   Sumerul, SymePµლი, ©YAMÅHÄტი ⚎ სადაც ტი = 800 JoBÆЛАР ЮВИЛÄР ЮбиЛÄР მგოსანი, რომელიც ვინძლო მოვიდა, მაგრამ ქვების გატაჩილებით გართული ბოღალტრები ვერც შეამჩნიეს და თქვა მან ნივიჟუს მირტყავთ? იქნებით წყვდიადში და უკვე გატრიალებას და წასვლას აპირებდა, მას კი ფრანგული ვილდგოგი აეკიდა და  მგოსანმა ცნობისმოყვარეობით დახედა ლა სიჩოჩხლეა, ეს ლა გაუკეთებიათ ...  
 
 have to find submarine color to compare: [submarine ColourTranslator](https://github.com/barionleg/pitch_color_synthesia/wiki/submarine-ColourTranslator)
 
