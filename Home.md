@@ -10,6 +10,9 @@ morse by different
 
 𒐕𒑰   Sumerul, SymePµლი, ©YAMÅHÄტი ⚎ სადაც ტი = 800 JoBÆЛАР ЮВИЛÄР ЮбиЛÄР მგოსანი, რომელიც ვინძლო მოვიდა, მაგრამ ე.წ. ქვების გატაჩილებით გართული ბოღალტერებითუმ ვერც შეამჩნიეს და თქვა მან: _ IBM ("uცენზuრო იბიომათ"), ნივიჟუს მირტყავთ? იქნებით წყვდიადში და უკვე გატრიალებას და წასვლას აპირებდა, მას კი ფრანგული ვილდგოგი აეკიდა და  მგოსანმა ცნობისმოყვარეობით დახედა ლა სიჩოჩხლეა, ეს ლა გაუკეთებიათ ...  
 
+[<img width="899" height="145" alt="image" src="https://github.com/user-attachments/assets/00dcca0a-a9de-4eae-b21c-02c8929f5cb4" />
+](https://aibolem.github.io/morse/)
+
 have to find submarine color to compare: [submarine ColourTranslator](https://github.com/barionleg/pitch_color_synthesia/wiki/submarine-ColourTranslator)
 
 lokalt: E:\Users\***\Pictures\Solar Audio\Submarine_work  
