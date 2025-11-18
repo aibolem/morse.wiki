@@ -1,6 +1,11 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+by ♭ & ♬ (short & long periods .:჻)
+
 https://aibolem.github.io/morse/
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ed0d179b-d9fe-46df-acba-06448042d60b" />
+
 
 morse by different
 
