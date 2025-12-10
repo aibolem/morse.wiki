@@ -160,3 +160,12 @@
 ](https://en.wikipedia.org/wiki/ASCII)
 
 <img width="960" height="655" alt="image" src="https://github.com/user-attachments/assets/ee65e326-ed02-480c-a660-2f1e635d21e6" />
+
+
+[Control code table](https://en.wikipedia.org/wiki/ASCII#:~:text=%5Bedit%5D-,Control%20code%20table,-%5Bedit%5D)
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/99660396-76eb-40a9-8d3b-d4fbfb212f4a" />
+
+
+
+
