@@ -151,3 +151,12 @@
 </td></tr></tbody></table>
 </td></tr></tbody></table>
 </td></tr></tbody></table>
+
+
+[ASCII ](https://en.wikipedia.org/wiki/ASCII)
+
+
+[ASCII chart from MIL-STD-188-100 (1972)
+](https://en.wikipedia.org/wiki/ASCII)
+
+<img width="960" height="655" alt="image" src="https://github.com/user-attachments/assets/ee65e326-ed02-480c-a660-2f1e635d21e6" />
