@@ -1,6 +1,16 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+· · · · 　· 　· – · · 　· – · · 　– – – hello
+
 -  |
+
+helium
+
+· · · · 　· 　· | · · 　· · 　· · | 　| |
+
+⠓⠑⠇⠊⠥⠍
+
+
 
 <img width="332" height="359" alt="image" src="https://github.com/user-attachments/assets/6ccb08a5-e904-4baf-8c15-4896cbc61a63" />
 
