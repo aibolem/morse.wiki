@@ -14,6 +14,14 @@ standard morse:  -.-. .. -- --..- ..- -. .. -..-- . -..--
 
 <img width="957" height="420" alt="image" src="https://github.com/user-attachments/assets/f212843f-52bf-4487-827e-283f68f2da64" />
 
+non standard translation
+
+<img width="960" height="418" alt="image" src="https://github.com/user-attachments/assets/65c48d60-fb58-4be1-8256-b72f88e3aa82" />
+
+
+___
+___
+
 
 · · · · 　· 　· – · · 　· – · · 　– – – hello
 
