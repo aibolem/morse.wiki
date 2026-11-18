@@ -1,7 +1,11 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+
+
+
 https://aibolem.github.io/morse/
 
+⠉⠊⠍⠽⠥⠝⠊⠞⠑⠞  cimyunitet  ©imyunitet   | · | · 　· · 　| | 　| · | | 　· · | 　| · 　· · 　| 　· 　| 　
 
 
 <img width="957" height="420" alt="image" src="https://github.com/user-attachments/assets/f212843f-52bf-4487-827e-283f68f2da64" />
