@@ -14,10 +14,13 @@ standard morse:  -.-. .. -- --..- ..- -. .. -..-- . -..--
 
 <img width="957" height="420" alt="image" src="https://github.com/user-attachments/assets/f212843f-52bf-4487-827e-283f68f2da64" />
 
-non standard translation
+non standard translation: ⠉⠊⠍⠽⠥⠝⠊⠞⠑⠞
 
 <img width="960" height="418" alt="image" src="https://github.com/user-attachments/assets/65c48d60-fb58-4be1-8256-b72f88e3aa82" />
 
+non standard translation 2:  | · | · 　· · 　| | 　| · | | 　· · | 　| · 　· · 　| 　· 　|
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3c3f7805-38ff-4932-a445-8229d93f873c" />
 
 ___
 ___
