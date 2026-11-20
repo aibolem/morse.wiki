@@ -97,6 +97,11 @@ https://aibolem.github.io/morse/i18n/Конечные%20автоматы%20—%2
 
 ![image](https://github.com/user-attachments/assets/30f03dc7-bd5d-4923-913d-5150beb0d276)
 
+https://aibolem.github.io/morse/i18n/алгорифм_Маркова_и_сеть_Петри.pdf
+
+
+<img width="473" height="436" alt="image" src="https://github.com/user-attachments/assets/7c1dbdc6-75ac-4e79-a14c-68c4cbb07db8" />
+
 
 <img src="https://github.com/aibolem/morse/blob/gh-pages/image/morse_comparison.svg">
 
