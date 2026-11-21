@@ -99,13 +99,23 @@ https://aibolem.github.io/morse/i18n/Конечные%20автоматы%20—%2
 
 https://aibolem.github.io/morse/i18n/алгорифм_Маркова_и_сеть_Петри.pdf
 
-<img width="1087" height="1476" alt="morze_tbiicsa periodbar -2" src="https://github.com/user-attachments/assets/807e5101-8515-4d4b-9856-1594392926c5" />
+
 
 
 <img width="473" height="436" alt="image" src="https://github.com/user-attachments/assets/7c1dbdc6-75ac-4e79-a14c-68c4cbb07db8" />
 
+___
+___
 
-<img src="https://github.com/aibolem/morse/blob/gh-pages/image/morse_comparison.svg">
+<img width="1087" height="1476" alt="morze_tbiicsa periodbar -2" src="https://github.com/user-attachments/assets/807e5101-8515-4d4b-9856-1594392926c5" />
+
+
+<!--<img src="https://github.com/aibolem/morse/blob/gh-pages/image/morse_comparison.svg">-->
+
+___
+___
+
+
 
 ```
 문자 부호  문자 부호			문자 부호   문자 부호			Римская азбука Морзе			Корейская азбука Морзе
